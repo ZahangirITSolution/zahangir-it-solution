@@ -114,6 +114,63 @@ footer {
     visibility: visible !important;
     text-shadow: 2px 2px 5px #003355 !important;
  }
+ 
+/* Contact Form Design */
+form {
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+form input,
+form textarea {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+form button {
+  width: 100%;
+  padding: 16px;
+  background: #08b6cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+}
+/* Mobile Contact Form Fix */
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 600px;
+    margin: 25px auto;
+}
+
+#contact form input,
+#contact form textarea,
+#contact form button {
+    display: block;
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#contact form textarea {
+    min-height: 130px;
+ }
 </style>
 </head>
 <body>
@@ -195,6 +252,33 @@ and digital marketing solutions for businesses.</p>
 
     <button type="submit">Send Message</button>
   </form>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio">
+    <h2>Our Portfolio</h2>
+
+    <div class="services">
+
+        <div class="service">
+            <h3>🌐 Personal Website</h3>
+            <p>Professional personal portfolio website.</p>
+            <a href="index.html" class="btn">View Website</a>
+        </div>
+
+        <div class="service">
+            <h3>💼 Business Website</h3>
+            <p>Modern and responsive business website.</p>
+            <a href="business.html" class="btn">View Website</a>
+        </div>
+
+        <div class="service">
+            <h3>📱 Affiliate Landing Page</h3>
+            <p>Professional affiliate marketing landing page.</p>
+            <a href="#" class="btn">Coming Soon</a>
+        </div>
+
+    </div>
 </section>
 
 
