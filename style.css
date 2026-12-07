@@ -491,3 +491,20 @@ body.dark .portfolio-card p {
         height: 180px !important;
     }
 }
+
+/* Footer Policy Links */
+footer a {
+    color: #00d4e6;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 6px;
+}
+
+footer a:visited {
+    color: #00d4e6;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
